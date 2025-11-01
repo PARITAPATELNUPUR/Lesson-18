@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Carousel</title>
+        <!-- Bootstrap 4 CSS -->
+
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+<!-- jQuery (required by Bootstrap 4) -->
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+
+
+<!-- Bootstrap 4 JS Bundle -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+    </head>
+    <body>
+        <div class="container mt-5">
+            <div id="mycarousel" class="carousel slide" data-ride="carousel">
+                <!--indicators using <ol> -->
+                    <ol class="carousel-indicators">
+                     <li data-target="#mycarousel" data-slide-to="0" class="active"></li>
+                     <li data-target="#mycarousel" data-slide-to="1"></li>
+                     <li data-target="#mycarousel" data-slide-to="2"></li>
+                    </ol>
+
+                 <!--slide-->   
+                 <div class="carousel-inner">
+                    <div class="carousel-item active">
+                      <img src="rainbow-with-sunset-over-field.webp" width="1000px" height="1000px" alt="Slide 1">
+                    </div>
+                 <div class="carousel-item">
+                   <img src="sunset.jpeg" width="1000px" height="1000px" alt="Slide 2">
+                 </div>
+                 </div>
+                 <div class="carousel-item">
+                  <img src="spiral-galaxy-milky-way-stars-deep-space-colorful-astronomy-2732x2732-5363.jpg" width="1000px" height="1000px" alt="Slide 3">
+                  </div>
+                  
+                  <!--controls-->
+                  <a class="carousel-control-prev" href="#mycarousel" role="button" data-slide="prev">
+
+<span class="carousel-control-prev-icon"></span>
+
+</a>
+
+<a class="carousel-control-next" href="#mycarousel" role="button" data-slide="next">
+
+<span class="carousel-control-next-icon"></span>
+
+</a>
+            </div>
+        </div>
+
+    </body>
+</html>
